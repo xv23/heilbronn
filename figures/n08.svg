@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 432" role="img">
+<title>8 points, 12 smallest triangles of area 0.0723764243</title>
+<rect width="432" height="432" fill="#fff"/>
+<rect x="16" y="16" width="400" height="400" fill="none" stroke="#1d2433" stroke-width="1.5"/>
+<polygon points="416.00,91.43 108.96,416.00 323.04,265.14" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="416.00,91.43 323.04,16.00 323.04,265.14" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="416.00,91.43 323.04,16.00 16.00,16.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="108.96,416.00 416.00,416.00 16.00,340.57" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="108.96,416.00 16.00,16.00 108.96,166.86" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="108.96,416.00 108.96,166.86 16.00,340.57" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="323.04,16.00 416.00,416.00 323.04,265.14" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="323.04,16.00 108.96,166.86 16.00,340.57" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="416.00,416.00 323.04,265.14 16.00,16.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="416.00,416.00 323.04,265.14 108.96,166.86" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="416.00,416.00 16.00,16.00 108.96,166.86" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="323.04,265.14 16.00,16.00 108.96,166.86" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<circle cx="416.00" cy="91.43" r="4.5" fill="#1d2433"/>
+<circle cx="108.96" cy="416.00" r="4.5" fill="#1d2433"/>
+<circle cx="323.04" cy="16.00" r="4.5" fill="#1d2433"/>
+<circle cx="416.00" cy="416.00" r="4.5" fill="#1d2433"/>
+<circle cx="323.04" cy="265.14" r="4.5" fill="#1d2433"/>
+<circle cx="16.00" cy="16.00" r="4.5" fill="#1d2433"/>
+<circle cx="108.96" cy="166.86" r="4.5" fill="#1d2433"/>
+<circle cx="16.00" cy="340.57" r="4.5" fill="#1d2433"/>
+</svg>

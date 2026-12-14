@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 432" role="img">
+<title>6 points, 6 smallest triangles of area 0.1250000000</title>
+<rect width="432" height="432" fill="#fff"/>
+<rect x="16" y="16" width="400" height="400" fill="none" stroke="#1d2433" stroke-width="1.5"/>
+<polygon points="114.20,16.00 314.20,16.00 16.00,216.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="114.20,16.00 314.20,16.00 416.00,216.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="114.20,16.00 117.80,416.00 16.00,216.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="314.20,16.00 317.80,416.00 416.00,216.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="317.80,416.00 117.80,416.00 16.00,216.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="317.80,416.00 117.80,416.00 416.00,216.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<circle cx="114.20" cy="16.00" r="4.5" fill="#1d2433"/>
+<circle cx="314.20" cy="16.00" r="4.5" fill="#1d2433"/>
+<circle cx="317.80" cy="416.00" r="4.5" fill="#1d2433"/>
+<circle cx="117.80" cy="416.00" r="4.5" fill="#1d2433"/>
+<circle cx="16.00" cy="216.00" r="4.5" fill="#1d2433"/>
+<circle cx="416.00" cy="216.00" r="4.5" fill="#1d2433"/>
+</svg>

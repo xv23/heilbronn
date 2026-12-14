@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 432" role="img">
+<title>7 points, 8 smallest triangles of area 0.0838590090</title>
+<rect width="432" height="432" fill="#fff"/>
+<rect x="16" y="16" width="400" height="400" fill="none" stroke="#1d2433" stroke-width="1.5"/>
+<polygon points="416.00,16.00 16.00,361.92 301.10,182.46" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="416.00,16.00 301.10,416.00 301.10,182.46" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="93.57,218.97 16.00,361.92 16.00,16.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="93.57,218.97 16.00,361.92 301.10,182.46" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="93.57,218.97 301.10,416.00 16.00,16.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="16.00,361.92 301.10,416.00 416.00,343.67" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="301.10,416.00 416.00,343.67 301.10,182.46" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="416.00,343.67 16.00,16.00 301.10,182.46" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<circle cx="416.00" cy="16.00" r="4.5" fill="#1d2433"/>
+<circle cx="93.57" cy="218.97" r="4.5" fill="#1d2433"/>
+<circle cx="16.00" cy="361.92" r="4.5" fill="#1d2433"/>
+<circle cx="301.10" cy="416.00" r="4.5" fill="#1d2433"/>
+<circle cx="416.00" cy="343.67" r="4.5" fill="#1d2433"/>
+<circle cx="16.00" cy="16.00" r="4.5" fill="#1d2433"/>
+<circle cx="301.10" cy="182.46" r="4.5" fill="#1d2433"/>
+</svg>

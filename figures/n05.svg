@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 432" role="img">
+<title>5 points, 4 smallest triangles of area 0.1924500897</title>
+<rect width="432" height="432" fill="#fff"/>
+<rect x="16" y="16" width="400" height="400" fill="none" stroke="#1d2433" stroke-width="1.5"/>
+<polygon points="16.00,416.00 16.00,149.33 246.94,16.00" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="16.00,416.00 282.67,416.00 416.00,185.06" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="16.00,149.33 246.94,16.00 416.00,185.06" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<polygon points="282.67,416.00 246.94,16.00 416.00,185.06" fill="#2f6fde" fill-opacity=".10" stroke="#2f6fde" stroke-opacity=".45" stroke-width=".8"/>
+<circle cx="16.00" cy="416.00" r="4.5" fill="#1d2433"/>
+<circle cx="16.00" cy="149.33" r="4.5" fill="#1d2433"/>
+<circle cx="282.67" cy="416.00" r="4.5" fill="#1d2433"/>
+<circle cx="246.94" cy="16.00" r="4.5" fill="#1d2433"/>
+<circle cx="416.00" cy="185.06" r="4.5" fill="#1d2433"/>
+</svg>
